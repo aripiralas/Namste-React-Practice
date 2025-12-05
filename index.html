@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="App.css" rel="stylesheet">
+    <title>Namste React</title>
+</head>
+<body>
+    <header>Hello i stay top of root div. Hence I am not replaced. 
+        By this we can know React is library can be applied for a selected div. But this is not the case with Angular. Angular is framework. 
+        Entire frame we need to take care in Angular </header>
+    <div id="root">
+        Akshay is here // this will be replaced by react code
+    </div>
+    <footer>Hello i stay below the root div. </footer>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="./App.js"></script>
+     <!-- follow the order of scripts tags
+    prod.min.js is for production use and development.min.js is for development use -->
+    <!-- <script>        
+        document.getElementById('root').innerHTML = "Hello World from JavaScript";
+    </script> -->   
+    <!-- what is cross origin?
+    cross origin is an attribute that is used to handle CORS (Cross-Origin Resource Sharing) 
+    requests in web development. 
+    When a web page makes a request to a different domain (origin) than the one it was served from, 
+    the browser enforces security policies to prevent malicious behavior. 
+    The crossOrigin attribute can be set to control how these requests are handled. 
+    -->
+</body>
+</html>
